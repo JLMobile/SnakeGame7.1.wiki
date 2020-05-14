@@ -19,6 +19,10 @@
 
 9) Revamped the background, snake, food, obstacle colours to make the game look more appealing.
 
+10) Added 'Pause' Key in order to pause and resume the game.
+
+11) Added Splash Screen before the main menu so that the game looks more appealing.
+
 ## Changed
 1) Food disappearing rate has been slowed down.
 
@@ -33,3 +37,5 @@
 6) Increase the speed of the snake after each food eaten.
 
 7) Characters cannot be inputted while gameplay is ongoing.
+
+8) Added extra sound effects in the before the splash screen and when the player loses.
